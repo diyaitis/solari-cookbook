@@ -2,10 +2,10 @@
   "sample book - price drop": {
     "value": "£51.77",
     "price": 51.77,
-    "checkedAt": "2027-01-01T00:24:27.848Z"
+    "checkedAt": "2027-01-01T07:21:58.411Z"
   },
   "sample book - stock change": {
     "value": "In stock (20 available)",
-    "checkedAt": "2027-01-01T00:24:29.288Z"
+    "checkedAt": "2027-01-01T07:21:59.956Z"
   }
 }
